@@ -1,1 +1,1 @@
-tinytag==1.5.0
+tinytag==2.2.1
